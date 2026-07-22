@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "name": "chicken Tikka",
+    "category": "bbq",
+    "description": "Tender marinated  grilled to perfection with aromatic spices",
+    "price": 480,
+    "image": "image/chicken tikaa.jpg"
+  },
+  {
+    "id": 2,
+    "name": "chicken Green Tikka",
+    "category": "bbq",
+    "description": "Juicy skewers with smoky char and traditional seasoning",
+    "price": 500,
+    "image": "image/green tikka.jpg"
+  },
+  {
+    "id": 3,
+    "name": "chicken White Tikka",
+    "category": "bbq",
+    "description": "Premium cuts slow-roasted over charcoal flames",
+    "price": 500,
+    "image": "image/wite tikka.jpg"
+  },
+  {
+    "id": 4,
+    "name": "chicken-Boti plate",
+    "category": "bbq",
+    "description": "Spicy bone-in pieces with rich marinade and herbs",
+    "price": 700,
+    "image": "image/chicken boti plate.jpg"
+  },
+  {
+    "id": 5,
+    "name": "chicken Drumsticks",
+    "category": "bbq",
+    "description": "Delicate drumm sticks with smoky flavor and tender meat",
+    "price": 460,
+    "image": "image/drumstick.jpg"
+  },
+  {
+    "id": 6,
+    "name": "seekh kebab plate",
+    "category": "bbq",
+    "description": "Seekh kebab made with hand-ground spiced meat",
+    "price": 700,
+    "image": "image/seekh kabab.jpg"
+  },
+  {
+    "id": 7,
+    "name": "seekh BOTI plate",
+    "category": "bbq",
+    "description": "Tender skewered meat with aromatic spices and herbs",
+    "price": 700,
+    "image": "image/seekh boti.jpg"
+  },
+  {
+    "id": 8,
+    "name": "RESHMI Kabab Plate",
+    "category": "bbq",
+    "description": "Tender skewered meat with aromatic spices and herbs",
+    "price": 700,
+    "image": "image/reshmi kaba.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Gola Kabab Plate",
+    "category": "bbq",
+    "description": "special goola kabab with chutney",
+    "price": 700,
+    "image": "image/gola kabab.jpg"
+  },
+  {
+    "id": 10,
+    "name": "malai boti plate",
+    "category": "bbq",
+    "description": "tender and soft malai bboti with creamy marinade and mild spices",
+    "price": 700,
+    "image": "image/malai boti.jpg"
+  },
+  {
+    "id": 11,
+    "name": "DEHLI Chargha full",
+    "category": "bbq",
+    "description": "special dehli chargha with aromatic spices and herbs",
+    "price": 1900,
+    "image": "image/chargha.jpg"
+  },
+  {
+    "id": 12,
+    "name": "DEHLI Chargha half",
+    "category": "bbq",
+    "description": "special dehli chargha with aromatic spices and herbs",
+    "price": 950,
+    "image": "image/chargha.jpg"
+  },
+
+  {
+    "id": 15,
+    "name": "CHICKEN KARAHI",
+    "category": "karahi",
+    "description": "Classic CHICKEN karahi cooked in tomato and green chili base",
+    "price": 1800,
+    "image": "image/karahi.jpg"
+  },
+  {
+    "id": 16,
+    "name": "white chicken karahi",
+    "category": "karahi",
+    "description": "Chicken white karahi with fresh cream and mild spices",
+    "price": 2000,
+    "image": "image/white karahi.jpg"
+  },
+  {
+    "id": 17,
+    "name": "green chicken karahi",
+    "category": "karahi",
+    "description": "Green chicken karahi with fresh coriander and green chilies",
+    "price": 2000,
+    "image": "image/green karahi.jpg"
+  },
+  
+  {
+    "id": 24,
+    "name": "zinger burger",
+    "category": "fastfood",
+    "description": " Zinger burger with crunchy coating and special mayo and lettuce and fries",
+    "price": 480,
+    "image": "image/zinger2.jpg"
+  },
+  {
+    "id": 25,
+    "name": "chicken burger",
+    "category": "fastfood",
+    "description": "Chicken burger with lettuce and mayo sauce in soft bun with fries",
+    "price": 450,
+    "image": "image/chicken burger.jpg"
+  },
+  {
+    "id": 26,
+    "name": "chicken cheese burger",
+    "category": "fastfood",
+    "description": "chicken cheese burger with melted cheese in fries",
+    "price": 500,
+    "image": "image/chicken cheese burger.jpg"
+  },
+  {
+    "id": 27,
+    "name": "chicken broast (half)",
+    "category": "fastfood",
+    "description": "Chicken broast with crispy coating and special seasoning served with fries",
+    "price": 600,
+    "image": "image/broast.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Beef burger",
+    "category": "fastfood",
+    "description": "Beef burger with lettuce and special sauce in a soft bun with fries",
+    "price": 450,
+    "image": "image/beef burger.jpg"
+  },
+  {
+    "id": 29,
+    "name": "crispy broast",
+    "category": "fastfood",
+    "description": "Chicken broast with crispy coating and special seasoning served with fries",
+    "price": 650,
+    "image": "image/crispy broast.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Club sandwich",
+    "category": "fastfood",
+    "description": "Club sandwich triple decker with fries and mayo sauce",
+    "price": 480,
+    "image": "image/club sandwich.jpg"
+  },
+  {
+    "id": 31,
+    "name": "BBQ club sandwich",
+    "category": "fastfood",
+    "description": "BBQ club sandwich with crispy coating and special seasoning served with fries",
+    "price": 600,
+    "image": "image/club sandwich.jpg"
+  },
+  {
+    "id": 32,
+    "name": "mayo garlic fries",
+    "category": "fastfood",
+    "description": "Crispy fries tossed in garlic mayo sauce and herbs",
+    "price": 200,
+    "image": "image/mayo garlic fries.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Fries",
+    "category": "fastfood",
+    "description": "Crispy fries with a variety of seasonings",
+    "price": 150,
+    "image": "image/fries.jpg"
+  },
+  {
+    "id": 34,
+    "name": "chicken broast (full)",
+    "category": "fastfood",
+    "description": "Crispy chicken broast with special seasoning served with fries",
+    "price": 1200,
+    "image": "image/broast.jpg"
+  },
+  {
+    "id": 35,
+    "name": "JUMBO zinger burger",
+    "category": "fastfood",
+    "description": "Jumbo zinger burger with extra crispy coating and special mayo and lettuce and fries",
+    "price": 600,
+    "image": "image/jumbo zinger burger.jpg"
+  },
+  {
+    "id": 36,
+    "name": "zinger cheese burger",
+    "category": "fastfood",
+    "description": "Zinger cheese burger with extra crispy coating and special mayo and lettuce and fries",
+    "price": 550,
+    "image": "image/zinger cheese burger.jpg"
+  },
+  {
+    "id": 37,
+    "name": "beef cheese burger",
+    "category": "fastfood",
+    "description": "Beef cheese burger with  special mayo and lettuce and fries",
+    "price": 500,
+    "image": "image/beef burger.jpg"
+  },
+  {
+    "id": 38,
+    "name": "beef mayo burger",
+    "category": "fastfood",
+    "description": "Beef mayo burger with  special mayo and lettuce and fries",
+    "price": 500,
+    "image": "image/beef mayo burger.jpg"
+  },
+  {
+    "id": 39,
+    "name": "zinger mayo garlic broast",
+    "category": "fastfood",
+    "description": "Crispy zinger broast with garlic mayo sauce and fries",
+    "price": 510,
+    "image": "image/crispy broast.jpg"
+  },
+  {
+    "id": 40,
+    "name": "zinger club sandwich",
+    "category": "fastfood",
+    "description": "Zinger club sandwich with extra crispy coating and special mayo and lettuce and fries",
+    "price": 600,
+    "image": "image/pexels-tochtliyeung1996-15362507.jpg"
+  },
+  {
+    "id": 41,
+    "name": "mayo cheese broast",
+    "category": "fastfood",
+    "description": "Crispy broast with garlic mayo sauce and melted cheese",
+    "price": 200,
+    "image": "image/broast.jpg"
+  },
+  
+  {
+    "id": 43,
+    "name": " chicken white fry",
+    "category": "fry",
+    "description": "boneless chicken cooked in fresh cream to perfection",
+    "price": 480,
+    "image": "image/white fry.jpg"
+  },
+  {
+    "id": 44,
+    "name": "chicken fry",
+    "category": "fry",
+    "description": "chicken fry with tomato sauce and special seasoning",
+    "price": 450,
+    "image": "image/fry.jpg"
+  },
+  {
+    "id": 45,
+    "name": "keema fry",
+    "category": "fry",
+    "description": "keema fry with spiced meat",
+    "price": 300,
+    "image": "image/keema fry.jpg"
+  },
+  {
+    "id": 46,
+    "name": "kaleji fry",
+    "category": "fry",
+    "description": "kaleji fry with aromatic spices and herbs",
+    "price": 300,
+    "image": "image/katakat.jpg"
+  },
+  {
+    "id": 47,
+    "name": "beef fry",
+    "category": "fry",
+    "description": "Beef fry with masala coating",
+    "price": 800,
+    "image": "image/beef fry.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Magaz fry",
+    "category": "fry",
+    "description": "magaz fry with rich spices and herbs",
+    "price": 500,
+    "image": "image/magaz fry.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Katakat fry",
+    "category": "fry",
+    "description": "Katakat fry with aromatic spices",
+    "price": 550,
+    "image": "image/katakat.jpg"
+  },
+  {
+    "id": 50,
+    "name": "white Magaz",
+    "category": "fry",
+    "description": "white magaz fry with creamy sauce and mild spices",
+    "price": 550,
+    "image": "image/fry.jpg"
+  },
+  {
+    "id": 51,
+    "name": "white qeema",
+    "category": "fry",
+    "description": "white qeema fry with creamy sauce and mild spices",
+    "price": 350,
+    "image": "image/white keema.jpg"
+  },
+  {
+    "id": 52,
+    "name": "chicken lacha fry red",
+    "category": "fry",
+    "description": "chicken lacha fry with aromatic spices",
+    "price": 450,
+    "image": "image/lacha red.jpg"
+  },
+  {
+    "id": 53,
+    "name": "chicken lacha fry white",
+    "category": "fry",
+    "description": "chicken lacha fry with creamy sauce and mild spices",
+    "price": 500,
+    "image": "image/lacha red.jpg"
+  },
+  {
+    "id": 54,
+    "name": "kabab fry",
+    "category": "fry",
+    "description": "kabab fry with aromatic spices and herbs",
+    "price": 300,
+    "image": "image/lacha red.jpg"
+  },
+  {
+    "id": 55,
+    "name": "seekh kabab fry plate",
+    "category": "fry",
+    "description": "seekh kabab fry with paratha and chutney platter",
+    "price": 800,
+    "image": "image/seekh kabab fry.jpg"
+  },
+  {
+    "id": 56,
+    "name": "Anda Ghotala",
+    "category": "fry",
+    "description": "Anda ghotala with aromatic spices and herbs",
+    "price": 200,
+    "image": "image/anda ghotala.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Tawa Tikka Fry",
+    "category": "fry",
+    "description": "Tawa tikka fry with aromatic spices and herbs",
+    "price": 650,
+    "image": "image/tawa tikka fry.jpg"
+  },
+  {
+    "id": 58,
+    "name": "Dal Chana Fry",
+    "category": "fry",
+    "description": "Dal chana fry with spices and herbs",
+    "price": 200,
+    "image": "image/dal chana fry.jpg"
+  },
+  {
+    "id": 59,
+    "name": "Dal Mash Fry",
+    "category": "fry",
+    "description": "Dal mash",
+    "price": 200,
+    "image": "image/dal mash fry.jpg"
+  },
+  {
+    "id": 60,
+    "name": "white makhni",
+    "category": "fry",
+    "description": "White makhni fry with white cream and mild spices",
+    "price": 550,
+    "image": "image/whote makhni.jpg"
+  },
+  {
+    "id": 61,
+    "name": "DEHLI BBQ Platter",
+    "category": "special",
+    "description": "special BBQ platter with chicken AND BEEF",
+    "price": 3500,
+    "image": "image/dehli bbq platter.jpg"
+  },
+  {
+    "id": 62,
+    "name": "CHARGA Pulao Platter",
+    "category": "special",
+    "description": "special dehli chargha  served with special pulao",
+    "price": 2400,
+    "image": "image/chargha pulao platter.jpg"
+  },
+  {
+    "id": 63,
+    "name": "CHICKEN ROLL",
+    "category": "rolls",
+    "description": "Chicken spicy roll with chutney and onion",
+    "price": 220,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 64,
+    "name": "BEEF Roll",
+    "category": "rolls",
+    "description": "Beef spicy roll with chutney and onion",
+    "price": 230,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 65,
+    "name": "Seekh kabab roll",
+    "category": "rolls",
+    "description": "Seekh kabab roll with chutney and onion",
+    "price": 230,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 66,
+    "name": "Shami kabab roll",
+    "category": "rolls",
+    "description": "Shami kabab roll with chutney and onion",
+    "price": 140,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 67,
+    "name": "Chatakh boti roll",
+    "category": "rolls",
+    "description": "Chatakh boti roll with spicy marinade and chutney",
+    "price": 240,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 68,
+    "name": "Chicken Mayo Roll",
+    "category": "rolls",
+    "description": "Chicken roll with mayonnaise ",
+    "price": 240,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 69,
+    "name": "Beef Mayo roll",
+    "category": "rolls",
+    "description": "Beef roll with mayonnaise ",
+    "price": 250,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 70,
+    "name": "ZINGER ROLL",
+    "category": "rolls",
+    "description": "Crispy zinger roll in puri paratha",
+    "price": 380,
+    "image": "image/zinger roll.jpg"
+  },
+  {
+    "id": 71,
+    "name": "Zinger Cheese Roll",
+    "category": "rolls",
+    "description": "Crispy zinger roll with melted cheese in puri paratha",
+    "price": 430,
+    "image": "image/zinger roll.jpg"
+  },
+  {
+    "id": 72,
+    "name": "Malai Boti roll",
+    "category": "rolls",
+    "description": "Malai boti roll with creamy mint sauce",
+    "price": 220,
+    "image": "image/roll.jpg"
+  },
+  {
+    "id": 73,
+    "name": "Special SHAPATAR ROLL",
+    "category": "rolls",
+    "description": "Special shapatar roll with CHICKEN AND BEEF and salad in puri paratha",
+    "price": 700,
+    "image": "image/shapatar.jpg"
+  },
+  {
+    "id": 77,
+    "name": "Chapati",
+    "category": "extras",
+    "description": "chapati",
+    "price": 80,
+    "image": "image/chapati.jpg"
+  },
+  {
+    "id": 78,
+    "name": "patatha",
+    "category": "extras",
+    "description": "paratha",
+    "price": 50,
+    "image": "image/paratha.jpg"
+  },
+  {
+    "id": 79,
+    "name": "puri paratha",
+    "category": "extras",
+    "description": "puri paratha",
+    "price": 60,
+    "image": "image/puri paratha.jpg"
+  }
+  
+]
