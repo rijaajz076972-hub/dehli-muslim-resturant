@@ -519,12 +519,12 @@
     "name": "Chapati",
     "category": "extras",
     "description": "chapati",
-    "price": 80,
+    "price": 20,
     "image": "image/chapati.jpg"
   },
   {
     "id": 78,
-    "name": "patatha",
+    "name": "paratha",
     "category": "extras",
     "description": "paratha",
     "price": 50,

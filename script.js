@@ -7,7 +7,7 @@
   'use strict';
 
   /* ---------------- Config ---------------- */
-  const WHATSAPP_NUMBER = '923122753117'; // 03122753117 in international format (Pakistan +92)
+  const WHATSAPP_NUMBER = '923152639707'; //03152639707 in international format (Pakistan +92)
   const CART_STORAGE_KEY = 'dmr_cart_v1';
 
   const CATEGORY_LABELS = {
